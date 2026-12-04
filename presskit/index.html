@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark Deco Racing · Press Kit</title>
+<meta name="description" content="Press kit for Dark Deco Racing — a 1930s Art Deco noir night-racing game for mobile, made by a solo developer.">
+<meta property="og:title" content="Dark Deco Racing — Press Kit">
+<meta property="og:description" content="1930s Art Deco noir night racing for mobile. Solo indie developer.">
+<meta property="og:image" content="images/web/hero.jpg">
+<link rel="icon" href="images/web/app_icon_192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0d14; --panel: #131725; --line: #3a3220; --gold: #d4af37; --gold-soft: #b8892e;
+    --text: #ece4d0; --muted: #a59d8b; --red: #7a1420;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.65 "Josefin Sans", "Century Gothic", sans-serif; }
+  a { color: var(--gold); }
+  img, video { max-width: 100%; display: block; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 78vh; display: flex; align-items: flex-end; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 35%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,13,20,.15) 0%, rgba(11,13,20,.55) 55%, var(--bg) 100%); }
+  .hero .wrap { position: relative; z-index: 1; padding-bottom: 48px; width: 100%; }
+  .kicker { letter-spacing: .32em; font-size: 13px; color: var(--gold-soft); text-transform: uppercase; }
+  h1 { font: 400 clamp(44px, 9vw, 96px)/1 "Poiret One", serif; letter-spacing: .06em; color: var(--gold); margin: 10px 0 6px; }
+  .tagline { font-size: clamp(17px, 2.4vw, 22px); max-width: 640px; margin: 0 0 22px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1px solid var(--gold-soft); padding: 5px 12px 3px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; background: rgba(11,13,20,.6); }
+
+  /* Sections */
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font: 400 32px/1.2 "Poiret One", serif; color: var(--gold); letter-spacing: .08em; margin: 0 0 6px; text-transform: uppercase; }
+  .rule { width: 120px; height: 1px; background: var(--gold-soft); margin: 0 0 26px; position: relative; }
+  .rule::after { content: ""; position: absolute; left: 50%; top: -3px; width: 7px; height: 7px; background: var(--gold); transform: translateX(-50%) rotate(45deg); }
+  .grid2 { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; }
+  @media (max-width: 820px) { .grid2 { grid-template-columns: 1fr; gap: 28px; } }
+
+  .facts { background: var(--panel); border: 1px solid var(--line); padding: 22px 24px; }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; }
+  .facts dt { color: var(--gold-soft); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; padding-top: 3px; }
+  .facts dd { margin: 0; }
+
+  ul.features { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+  @media (max-width: 700px) { ul.features { grid-template-columns: 1fr; } }
+  ul.features li { padding-left: 22px; position: relative; }
+  ul.features li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg); }
+  ul.features b { color: var(--gold); font-weight: 600; }
+
+  .video { border: 1px solid var(--line); background: #000; }
+  .note { color: var(--muted); font-size: 14px; }
+
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .shots.cockpits { margin-top: 12px; }
+  @media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
+  .shots a { border: 1px solid var(--line); display: block; transition: border-color .2s; }
+  .shots a:hover { border-color: var(--gold); }
+
+  .btn { display: inline-block; border: 1px solid var(--gold); color: var(--bg); background: var(--gold); padding: 10px 20px 8px; text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font-size: 14px; font-weight: 600; }
+  .btn.ghost { background: transparent; color: var(--gold); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .logo-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .logo-row img { width: 96px; height: 96px; border: 1px solid var(--line); }
+
+  .tr { background: var(--panel); border: 1px solid var(--line); padding: 22px 24px; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="images/web/hero.jpg" alt="Dark Deco Racing main menu: a 1930s roadster on a turntable under a giant moon and a suspension bridge">
+  <div class="wrap">
+    <div class="kicker">Press Kit · Night Racing · 1933</div>
+    <h1>DARK DECO RACING</h1>
+    <p class="tagline">A 1930s Art Deco noir night-racing game for mobile — rain-slick streets, a giant moon, police on your tail. Made by one 21-year-old solo developer.</p>
+    <div class="chips">
+      <span class="chip">Android · Google Play</span>
+      <span class="chip">Free to play</span>
+      <span class="chip">7 languages</span>
+      <span class="chip">Solo indie</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap grid2">
+      <div>
+        <h2>The Game</h2>
+        <div class="rule"></div>
+        <p>It is 1933. The city never sleeps, and neither do the bootleggers. <b>Dark Deco Racing</b> drops you behind the wheel of hand-built 1930s machines and lets you tear through an Art Deco city at midnight — under neon-gold facades, through tiled tunnels, past a suspension bridge silhouetted against an enormous moon.</p>
+        <p>Race rivals through the rain, outrun the precinct in a pursuit, or switch sides and hunt bootleggers as the police. Every car can be driven from a hand-crafted Art Deco cockpit, and a one-tap Noir filter turns the whole city into a black-and-white crime film.</p>
+        <p>The game is built mobile-first: touch or tilt steering, optional auto-throttle, short races and a 60 FPS target on mid-range phones.</p>
+      </div>
+      <aside class="facts">
+        <dl>
+          <dt>Title</dt><dd>Dark Deco Racing</dd>
+          <dt>Developer</dt><dd>unfollowearth (solo developer, Türkiye)</dd>
+          <dt>Platform</dt><dd>Android (Google Play). iOS and PC planned.</dd>
+          <dt>Status</dt><dd>Closed testing — open testing coming soon</dd>
+          <dt>Price</dt><dd>Free. No ads, no in-app purchases, works offline.</dd>
+          <dt>Genre</dt><dd>Arcade / sim-arcade racing</dd>
+          <dt>Languages</dt><dd>English, Türkçe, Português (BR), Español, Deutsch, Français, Italiano</dd>
+          <dt>Engine</dt><dd>Unity 6 (URP)</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Features</h2>
+      <div class="rule"></div>
+      <ul class="features">
+        <li><b>7 fictional 1930s cars</b> — from the nimble Brass Sparrow '31 to the armored Consigliere '36 limousine, each with its own handling and stats.</li>
+        <li><b>An Art Deco city at night</b> — rain, tunnels, a moonlit skyline and a suspension bridge, built for atmosphere first.</li>
+        <li><b>Four ways to play</b> — Night Race, Free Roam, Pursuit Escape and Police Interceptor.</li>
+        <li><b>Rivals and police</b> — racers to beat and patrol cars that chase, block and box you in.</li>
+        <li><b>Art Deco cockpits</b> — drive from inside with brass gauges, walnut and lacquer dashboards.</li>
+        <li><b>Noir filter</b> — one tap turns the city into a black-and-white crime film.</li>
+        <li><b>Garage</b> — paints, rims, nitro flame colors and upgrades; spin the car by hand.</li>
+        <li><b>Photo mode</b> — frame your car and save the shot straight to your gallery.</li>
+        <li><b>Mobile-first controls</b> — touch buttons or tilt steering, auto-throttle option and a custom button layout editor.</li>
+        <li><b>Runs smoothly</b> — 30 / 60 / max FPS options and Low / Medium / High graphics presets.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Video</h2>
+      <div class="rule"></div>
+      <video class="video" controls preload="none" poster="media/garage_showcase_poster.jpg">
+        <source src="media/garage_showcase.mp4" type="video/mp4">
+      </video>
+      <p class="note">Garage showcase · all 7 cars · 19 s · with the in-game menu music. Free to use in coverage.</p>
+    </div>
+  </section>
+
+  <section id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <div class="rule"></div>
+      <div class="shots">
+        <a href="images/full/01_main_menu.jpg"><img loading="lazy" src="images/web/01_main_menu.jpg" alt="Main menu with the moon and the bridge"></a>
+        <a href="images/full/02_night_race_rain.jpg"><img loading="lazy" src="images/web/02_night_race_rain.jpg" alt="Night race in the rain"></a>
+        <a href="images/full/03_garage_midnight_roadster.jpg"><img loading="lazy" src="images/web/03_garage_midnight_roadster.jpg" alt="Garage with the Midnight Roadster '37"></a>
+        <a href="images/full/04_noir_filter.jpg"><img loading="lazy" src="images/web/04_noir_filter.jpg" alt="Noir filter: the race in black and white"></a>
+      </div>
+      <div class="shots cockpits">
+        <a href="images/full/06_cockpit_silver_arrow.jpg"><img loading="lazy" src="images/web/06_cockpit_silver_arrow.jpg" alt="Silver Arrow '33 cockpit: driving toward the moon and an Art Deco tunnel"></a>
+        <a href="images/full/07_cockpit_midnight_roadster.jpg"><img loading="lazy" src="images/web/07_cockpit_midnight_roadster.jpg" alt="Midnight Roadster '37 cockpit"></a>
+        <a href="images/full/08_cockpit_bootlegger.jpg"><img loading="lazy" src="images/web/08_cockpit_bootlegger.jpg" alt="Bootlegger '34 cockpit with brass gauges"></a>
+        <a href="images/full/09_cockpit_noir_roadster.jpg"><img loading="lazy" src="images/web/09_cockpit_noir_roadster.jpg" alt="Midnight Roadster cockpit with the Noir filter"></a>
+      </div>
+      <div class="btns">
+        <a class="btn" href="DarkDecoRacing_PressKit.zip" download>Download all images (ZIP)</a>
+      </div>
+      <p class="note">Click any image for the full-resolution file. All screenshots are captured in-game.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid2">
+      <div>
+        <h2>The Developer</h2>
+        <div class="rule"></div>
+        <p>Dark Deco Racing is made by <b>unfollowearth</b>, a 21-year-old solo developer from Türkiye. Code, cars, city, cockpits, menus and the noir look are all built by one person, with the game shaped in the open with players from the closed test.</p>
+        <p>Development is shared as a day-by-day devlog on TikTok, YouTube Shorts and Reddit.</p>
+      </div>
+      <div>
+        <h2>Logo &amp; Icon</h2>
+        <div class="rule"></div>
+        <div class="logo-row">
+          <img src="images/web/app_icon_192.png" alt="Dark Deco Racing app icon">
+          <a class="btn ghost" href="images/full/app_icon_512.png" download>App icon (512 px)</a>
+          <a class="btn ghost" href="images/full/00_key_art.jpg" download>Key art</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap grid2">
+      <div>
+        <h2>Contact</h2>
+        <div class="rule"></div>
+        <p>Press, creators and streamers: I am happy to send a closed-test invite or answer questions.</p>
+        <p><b>Email:</b> <a href="mailto:unfollowearth@gmail.com">unfollowearth@gmail.com</a></p>
+        <p><b>Google Play:</b> coming soon (open testing)</p>
+        <p class="note"><a href="../privacy-policy.html">Privacy policy</a></p>
+      </div>
+      <div class="tr" lang="tr">
+        <h2>Türkçe Özet</h2>
+        <div class="rule"></div>
+        <p><b>Dark Deco Racing</b>, 21 yaşında tek başına geliştirici <b>unfollowearth</b> tarafından yapılan, 1930'lar Art Deco Noir atmosferinde geçen bir mobil gece yarışı oyunu. 7 kurgusal klasik araç, yağmurlu gece şehri, polis kovalamacaları, Art Deco kokpitler ve tek dokunuşla siyah-beyaz Noir filtresi. Android'de kapalı testte; açık test yakında. Basın ve içerik üreticileri için test daveti gönderebilirim.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 unfollowearth · Dark Deco Racing. Screenshots and video may be used freely in coverage of the game.</div>
+</footer>
+
+</body>
+</html>
